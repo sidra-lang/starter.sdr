@@ -3,7 +3,7 @@ version = "0.1.0"
 entry = "src/main.sdr"
 
 [deps]
-cloudflare = { git = "https://github.com/sidra-lang/cloudflare.sdr", version = "0.1.0" }
+cloudflare = { git = "https://github.com/sidra-lang/cloudflare.sdr", version = "0.2.0" }
 
 [target.wasm-gc]
 exports = ["cf_fetch"]
